@@ -22,7 +22,7 @@ Exporta cada vista trabajada a PNG en `docs/modelos/imagenes/` y añade aquí su
 
 ### 3.1 Gestión de usuarios
 
-Pendiente. Imagen prevista: `clases-dominio-gestion-usuarios.png`. Fuente principal: acta §2 y acuerdos del apartado 9.
+Pendiente. Imagen prevista: [`clases-dominio-gestion-usuarios.png`.](https://github.com/albertog987/simbiosis-proyecto-isi-plantilla-alberto/blob/main/docs/modelos/imagenes/clases-dominio-gestion-usuarios.png) Fuente principal: acta §2 y acuerdos del apartado 9.
 
 ### 3.2 Gestión de recetas
 
