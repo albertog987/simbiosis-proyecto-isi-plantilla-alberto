@@ -26,19 +26,19 @@ Pendiente. Imagen prevista: [`clases-dominio-gestion-usuarios.png`.](https://git
 
 ### 3.2 Gestión de recetas
 
-Pendiente. Imagen prevista: `clases-dominio-gestion-recetas.png`. Fuente principal: acta §3 y acuerdos del apartado 9.
+Pendiente. Imagen prevista: `[clases-dominio-gestion-recetas.png](https://github.com/albertog987/simbiosis-proyecto-isi-plantilla-alberto/blob/main/docs/modelos/imagenes/clases-dominio-gestion-recetas.png)`. Fuente principal: acta §3 y acuerdos del apartado 9.
 
 ### 3.3 Foro
 
-Pendiente. Imagen prevista: `clases-dominio-foro.png`. Fuente principal: acta §4 y acuerdos del apartado 9.
+Pendiente. Imagen prevista: `[clases-dominio-foro.png](https://github.com/albertog987/simbiosis-proyecto-isi-plantilla-alberto/blob/main/docs/modelos/imagenes/clases-dominio-foro.png)`. Fuente principal: acta §4 y acuerdos del apartado 9.
 
 ### 3.4 Gestión de datos de salud
 
-Pendiente. Imagen prevista: `clases-dominio-gestion-datos-salud.png`. Fuente principal: acta §5 y acuerdos del apartado 9.
+Pendiente. Imagen prevista: `[clases-dominio-gestion-datos-salud.png](https://github.com/albertog987/simbiosis-proyecto-isi-plantilla-alberto/blob/main/docs/modelos/imagenes/clases-dominio-gestion-datos-salud.png)`. Fuente principal: acta §5 y acuerdos del apartado 9.
 
 ### 3.5 Gestión de publicaciones de salud
 
-Pendiente. Imagen prevista: `clases-dominio-gestion-publicaciones-salud.png`. Fuente principal: acta §6 y acuerdos del apartado 9.
+Pendiente. Imagen prevista: `[clases-dominio-gestion-publicaciones-salud.png](https://github.com/albertog987/simbiosis-proyecto-isi-plantilla-alberto/blob/main/docs/modelos/imagenes/clases-dominio-gestion-publicaciones-salud.png)`. Fuente principal: acta §6 y acuerdos del apartado 9.
 
 ### 3.6 Moderación de contenidos
 
